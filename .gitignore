@@ -1,0 +1,27 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal configuration and job-search data (never commit)
+/config/profile.yaml
+/data/
+*.sqlite
+*.sqlite3
+*.db
+tracker.csv
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,57 @@
+# Spain-oriented public career boards. All are read-only public ATS feeds.
+# The agent still screens each vacancy for an Operations-first role match, recency,
+# and explicit Spain work eligibility. A generic "Remote" listing remains unconfirmed.
+companies:
+  # Existing boards
+  - name: Typeform
+    ats: greenhouse
+    board: typeform
+
+  - name: GitLab
+    ats: greenhouse
+    board: gitlab
+
+  - name: Eucalyptus
+    ats: greenhouse
+    board: eucalyptus
+
+  - name: Veeva Systems
+    ats: lever
+    board: veeva
+
+  - name: Contentsquare
+    ats: lever
+    board: contentsquare
+
+  - name: Bigblue
+    ats: lever
+    board: bigblue
+
+  - name: 360Learning
+    ats: lever
+    board: 360learning
+
+  # Additional employers with Spain/Barcelona vacancies on public ATS boards
+  - name: Seqera
+    ats: ashby
+    board: seqera.io
+
+  - name: Qonto
+    ats: ashby
+    board: qonto
+
+  - name: Airwallex
+    ats: ashby
+    board: airwallex
+
+  - name: Dandy
+    ats: ashby
+    board: dandy
+
+  - name: Veepee
+    ats: lever
+    board: veepee
+
+  - name: TSMG
+    ats: lever
+    board: tsmg

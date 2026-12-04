@@ -1,0 +1,51 @@
+# Copy this file to config/profile.yaml and replace the example values with your own.
+# Do not commit config/profile.yaml: it may contain personal employment preferences and career history.
+profile:
+  headline: "Your professional headline"
+  location: "Your preferred work location"
+  target_salary_eur: 0
+  seniority: ["mid-level", "senior"]
+  languages: ["Add language and proficiency"]
+  summary: >-
+    Add a concise professional summary based only on your verified experience.
+  experience_evidence:
+    - area: "Project delivery"
+      evidence: "Describe a project you personally delivered and the measurable result."
+  strengths:
+    - "Cross-functional collaboration"
+    - "Process improvement"
+  achievements:
+    - "Add a measurable achievement you can substantiate."
+  avoid: []
+
+role_tracks:
+  - name: "Operations & Program Management"
+    group: "Operations"
+    priority: 100
+    keywords:
+      - "business operations"
+      - "program manager"
+      - "project manager"
+      - "process improvement"
+      - "operational excellence"
+  - name: "Trust & Safety / Risk Operations"
+    group: "Operations"
+    priority: 90
+    keywords:
+      - "trust and safety"
+      - "risk operations"
+      - "content operations"
+      - "compliance operations"
+
+search_terms:
+  - "business operations manager"
+  - "program manager operations"
+  - "project manager operations"
+  - "process improvement manager"
+
+sales_preferences:
+  enabled: false
+  allowed_title_terms: []
+  excluded_title_terms: []
+  market_terms: []
+  max_required_sales_experience_years: 3
